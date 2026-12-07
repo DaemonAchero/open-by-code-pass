@@ -23,7 +23,7 @@ Repository: https://github.com/DaemonAchero/open-by-code-pass
 
 - Windows.
 - Python 3.9 or newer.
-- The `opencode` executable available on `PATH`.
+- The `opencode` executable available on `PATH` (install step below).
 - Firefox installed in one of the standard locations.
 - Python packages: `requests`, `websocket-client`.
 
@@ -32,6 +32,18 @@ Optional:
 - Cloudflare WARP and `warp-cli.exe` for automatic egress rotation.
 
 ## Install
+
+### 1. Install the opencode CLI
+
+```
+curl -fsSL https://opencode.ai | bash
+opencode --version
+```
+
+The version command must print a version number before continuing. On Windows,
+run the same command in Git Bash, WSL, or another bash shell.
+
+### 2. Install MAHI
 
 ```
 git clone https://github.com/DaemonAchero/open-by-code-pass.git
